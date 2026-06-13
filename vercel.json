@@ -4,7 +4,7 @@
   "outputDirectory": "dist",
   "framework": null,
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/server/index.js" }
+    { "source": "/api/(.*)", "destination": "/api" }
   ],
   "crons": [
     { "path": "/api/cron", "schedule": "0 13 * * *" }
