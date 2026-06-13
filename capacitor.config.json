@@ -1,0 +1,9 @@
+{
+  "appId": "marketing.cluster.clusterag",
+  "appName": "ClusterAG",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "https"
+  }
+}
